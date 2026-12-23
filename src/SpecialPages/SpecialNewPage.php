@@ -7,7 +7,7 @@ use MediaWiki\Title\Title;
 
 final class SpecialNewPage extends SpecialNewPageBase {
 	public function __construct() {
-		parent::__construct( 'NewPage', 'edit' );
+		parent::__construct( 'NewPage' );
 	}
 
 	protected function getJsModuleName(): string {

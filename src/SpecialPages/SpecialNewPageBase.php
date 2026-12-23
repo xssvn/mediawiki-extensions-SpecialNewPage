@@ -6,6 +6,10 @@ use MediaWiki\HTMLForm\HTMLForm;
 use MediaWiki\SpecialPage\FormSpecialPage;
 
 abstract class SpecialNewPageBase extends FormSpecialPage {
+	public function getRestriction(): string {
+		return 'edit';
+	}
+
 	/**
 	 * Add header elements like block log entries, etc.
 	 * @return string

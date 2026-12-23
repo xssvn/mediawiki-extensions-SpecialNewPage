@@ -11,10 +11,7 @@
 	"license-name": "GPL-2.0-or-later",
 	"type": "specialpage",
 	"requires": {
-		"MediaWiki": ">= 1.43.0",
-		"platform": {
-			"php": ">= 8.1"
-		}
+		"MediaWiki": ">= 1.47.0"
 	},
 	"MessagesDirs": {
 		"NewPage": [
@@ -31,8 +28,8 @@
 	"ResourceModules": {
 		"ext.newpage": {
 			"class": "MediaWiki\\Extension\\NewPage\\ResourceLoader\\NewPageModule",
-			"es6": true,
 			"dependencies": [
+				"mediawiki.jqueryMsg",
 				"mediawiki.widgets"
 			],
 			"packageFiles": [

@@ -5,7 +5,7 @@ use MediaWiki\HTMLForm\HTMLForm;
 
 final class SpecialNewRedirect extends SpecialNewPageBase {
 	public function __construct() {
-		parent::__construct( 'NewRedirect', 'edit' );
+		parent::__construct( 'NewRedirect' );
 	}
 
 	protected function getJsModuleName(): string {
